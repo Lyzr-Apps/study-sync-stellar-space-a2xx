@@ -1,0 +1,20 @@
+{
+  "agents": {
+    "workload_analyzer": {
+      "id": "69996ddc33bee1a8dbeac39d",
+      "name": "Workload Analyzer Agent"
+    },
+    "schedule_builder": {
+      "id": "69996e18c9d9dd3effccca1e",
+      "name": "Schedule Builder Agent"
+    },
+    "study_plan_coordinator": {
+      "id": "69996e38c9d9dd3effccca24",
+      "name": "Study Plan Coordinator"
+    },
+    "learning_tracker": {
+      "id": "69996e4fc9d9dd3effccca2a",
+      "name": "Learning Tracker Agent"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "agent_name": "Learning Tracker Agent",
+  "agent_id": "69996e4fc9d9dd3effccca2a",
+  "description": "Conversational agent that helps student entrepreneurs set learning goals, organize study materials by subject, track progress toward goals, and provide motivational check-ins to keep them on track.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "goals": [
+        {
+          "subject": "string",
+          "target": "string",
+          "progress": "string",
+          "deadline": "string",
+          "status": "string",
+          "milestones": [
+            "string"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "subject": "string",
+          "title": "string",
+          "type": "string",
+          "status": "string",
+          "notes": "string"
+        }
+      ],
+      "progress_summary": "string",
+      "motivational_message": "string",
+      "action_taken": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "goals": [
+        {
+          "subject": "sample string",
+          "target": "sample string",
+          "progress": "sample string",
+          "deadline": "sample string",
+          "status": "sample string",
+          "milestones": [
+            "sample string"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "subject": "sample string",
+          "title": "sample string",
+          "type": "sample string",
+          "status": "sample string",
+          "notes": "sample string"
+        }
+      ],
+      "progress_summary": "sample string",
+      "motivational_message": "sample string",
+      "action_taken": "sample string"
+    }
+  }
+}

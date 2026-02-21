@@ -9,8 +9,8 @@ import { AgentInterceptorProvider } from '@/components/AgentInterceptorProvider'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Next.js App',
-  description: 'Built with Next.js, React, and Tailwind CSS',
+  title: 'StudyFlow',
+  description: 'AI-powered study planning and learning tracker for student entrepreneurs',
   icons: {
     icon: '/lyzr.png',
   },

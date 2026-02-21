@@ -1,0 +1,120 @@
+{
+  "agent_name": "Study Plan Coordinator",
+  "agent_id": "69996e38c9d9dd3effccca24",
+  "description": "Manager agent that coordinates the workload analysis and schedule building workflow for student entrepreneurs. Delegates to the Workload Analyzer Agent and Schedule Builder Agent, then aggregates results into a comprehensive, optimized study plan.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "weekly_schedule": [
+        {
+          "day": "string",
+          "sessions": [
+            {
+              "subject": "string",
+              "start_time": "string",
+              "end_time": "string",
+              "study_technique": "string",
+              "type": "string"
+            }
+          ],
+          "total_hours": "number"
+        }
+      ],
+      "study_technique_recommendations": [
+        {
+          "subject": "string",
+          "technique": "string",
+          "details": "string",
+          "rationale": "string"
+        }
+      ],
+      "workload_alerts": [
+        {
+          "day": "string",
+          "alert_level": "string",
+          "message": "string",
+          "suggestion": "string"
+        }
+      ],
+      "wellness_reminders": [
+        {
+          "time": "string",
+          "type": "string",
+          "message": "string"
+        }
+      ],
+      "summary": {
+        "total_study_hours": "number",
+        "subjects_covered": [
+          "string"
+        ],
+        "conflict_resolutions": [
+          "string"
+        ],
+        "entrepreneurial_hours": "number",
+        "balance_assessment": "string",
+        "key_recommendations": [
+          "string"
+        ]
+      }
+    }
+  },
+  "example_response": {
+    "result": {
+      "weekly_schedule": [
+        {
+          "day": "sample string",
+          "sessions": [
+            {
+              "subject": "sample string",
+              "start_time": "sample string",
+              "end_time": "sample string",
+              "study_technique": "sample string",
+              "type": "sample string"
+            }
+          ],
+          "total_hours": 0
+        }
+      ],
+      "study_technique_recommendations": [
+        {
+          "subject": "sample string",
+          "technique": "sample string",
+          "details": "sample string",
+          "rationale": "sample string"
+        }
+      ],
+      "workload_alerts": [
+        {
+          "day": "sample string",
+          "alert_level": "sample string",
+          "message": "sample string",
+          "suggestion": "sample string"
+        }
+      ],
+      "wellness_reminders": [
+        {
+          "time": "sample string",
+          "type": "sample string",
+          "message": "sample string"
+        }
+      ],
+      "summary": {
+        "total_study_hours": 0,
+        "subjects_covered": [
+          "sample string"
+        ],
+        "conflict_resolutions": [
+          "sample string"
+        ],
+        "entrepreneurial_hours": 0,
+        "balance_assessment": "sample string",
+        "key_recommendations": [
+          "sample string"
+        ]
+      }
+    }
+  }
+}

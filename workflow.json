@@ -1,0 +1,100 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Input",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "study_plan_coordinator",
+        "type": "Agent",
+        "label": "Study Plan Coordinator (Manager)",
+        "nodeCategory": "agent",
+        "agent_id": "69996e38c9d9dd3effccca24",
+        "model": "gpt-4.1",
+        "provider": "openai",
+        "temperature": 0.3,
+        "top_p": 1,
+        "managed_agents": [
+          "69996ddc33bee1a8dbeac39d",
+          "69996e18c9d9dd3effccca1e"
+        ]
+      },
+      {
+        "id": "workload_analyzer",
+        "type": "Agent",
+        "label": "Workload Analyzer Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69996ddc33bee1a8dbeac39d",
+        "model": "gpt-4.1",
+        "provider": "openai",
+        "temperature": 0.2,
+        "top_p": 1,
+        "parent": "study_plan_coordinator"
+      },
+      {
+        "id": "schedule_builder",
+        "type": "Agent",
+        "label": "Schedule Builder Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69996e18c9d9dd3effccca1e",
+        "model": "gpt-4.1",
+        "provider": "openai",
+        "temperature": 0.3,
+        "top_p": 1,
+        "parent": "study_plan_coordinator",
+        "tools": [
+          "GOOGLECALENDAR_LIST_CALENDARS",
+          "GOOGLECALENDAR_CREATE_EVENT",
+          "GOOGLECALENDAR_FIND_FREE_SLOTS",
+          "GOOGLECALENDAR_FIND_EVENT"
+        ]
+      },
+      {
+        "id": "learning_tracker",
+        "type": "Agent",
+        "label": "Learning Tracker Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69996e4fc9d9dd3effccca2a",
+        "model": "gpt-4.1",
+        "provider": "openai",
+        "temperature": 0.5,
+        "top_p": 0.95
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "study_plan_coordinator"
+      },
+      {
+        "source": "study_plan_coordinator",
+        "target": "workload_analyzer"
+      },
+      {
+        "source": "study_plan_coordinator",
+        "target": "schedule_builder"
+      },
+      {
+        "source": "input_node",
+        "target": "learning_tracker"
+      },
+      {
+        "source": "study_plan_coordinator",
+        "target": "output_node"
+      },
+      {
+        "source": "learning_tracker",
+        "target": "output_node"
+      }
+    ]
+  }
+}
